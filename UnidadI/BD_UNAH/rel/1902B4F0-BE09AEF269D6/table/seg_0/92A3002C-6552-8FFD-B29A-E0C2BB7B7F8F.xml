@@ -1,0 +1,53 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="92A3002C-6552-8FFD-B29A-E0C2BB7B7F8F" name="TBL_TIPOS_EMPLEADOS">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-03 00:26:14 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<ordsAlias>table_6</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="CODIGO_TIPO_EMPLEADO" id="39E0C403-987E-4ECC-3BA3-1470D13C86C0">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-03 00:26:45 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="TIPO_EMPLEADO" id="901E30B8-A07E-3D8C-8E54-9AE721449581">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-03 00:26:45 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DESCRIPCION" id="99AA68ED-24AC-96DB-5501-38421583EACC">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-03 00:26:45 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="462BC3DA-ADB7-35A8-573D-7B2AD9795019" name="TBL_TIPOS_EMPLEADOS_PK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-03 00:26:45 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="39E0C403-987E-4ECC-3BA3-1470D13C86C0"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,80 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="B2816D4A-F06F-A830-96BF-EFA3D7CDBE81" name="TBL_TITULOS">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:37:44 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<ordsAlias>table_8</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="CODIGO_TITULO" id="52EEEBF6-384D-192B-A26B-A1B9EE7E4CCB">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:39:56 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="1EE026FA-0523-B951-A2B2-584B0CC574F2" referredColumn="0C9F58A3-03DF-75D9-9565-C2171327A17D"/>
+</associations>
+</Column>
+<Column name="CODIGO_GRADO" id="3B8258F6-9EE4-5E35-A5C8-F660FF2B44EA">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:39:33 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="CF01D0CB-4E5B-A391-31F0-B06D73D65947" referredColumn="11D1B972-8170-CC30-EB54-185C851649A0"/>
+</associations>
+</Column>
+<Column name="PROMEDIO" id="8588B61A-C2F1-3E5A-3F5F-F678EED62068">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:38:46 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="E1585051-0DF5-5922-57EB-307B97E1DA27" name="TBL_TITULOS_PK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:40:28 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="52EEEBF6-384D-192B-A26B-A1B9EE7E4CCB"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="79ACDF45-013E-DF76-B22F-67D42FED3D8D" name="TBL_TITULOS_TBL_GRADOS_FK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:39:33 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="3B8258F6-9EE4-5E35-A5C8-F660FF2B44EA"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="3B0033B1-FBA0-5D92-5844-7848D51E99C7" name="TBL_TITULOS_TBL_LOGROS_FK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:39:56 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="52EEEBF6-384D-192B-A26B-A1B9EE7E4CCB"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,53 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="F76C8CF9-5474-D40C-AEC5-4969ABF57559" name="TBL_HABILIDADES">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-12 00:17:56 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<ordsAlias>table_14</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="CODIGO_HABILIDAD" id="5ABF4B39-C808-9BC3-9281-9A7E61D81B13">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-12 00:18:26 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="NOMBRE_HABILIDAD" id="40DAD9DC-2928-3817-F777-66CF81CF8F4D">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-12 00:18:26 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DESCRIPCION" id="19E4EAB3-877C-8BFE-8B9F-F61C99023EA9">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-12 00:18:26 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="681AC1C8-8289-598A-6F1A-428AE79C4D38" name="TBL_HABILIDADES_PK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-12 00:18:26 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="5ABF4B39-C808-9BC3-9281-9A7E61D81B13"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

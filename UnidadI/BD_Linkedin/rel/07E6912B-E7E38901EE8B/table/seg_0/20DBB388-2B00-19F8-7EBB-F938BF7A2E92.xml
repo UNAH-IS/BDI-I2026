@@ -1,0 +1,221 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="20DBB388-2B00-19F8-7EBB-F938BF7A2E92" name="TBL_USUARIOS">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:21:06 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<ordsAlias>table_1</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="CODIGO_USUARIO" id="2F0A8724-2513-E1D3-68AB-129938F5C078">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:24:16 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CODIGO_LUGAR_RESIDENCIA" id="ACF6C67E-73B7-531F-1381-C72EA640E3B8">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:26:24 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="4FAF368A-FC9D-A29E-B046-41AF458F8CCA" referredColumn="4226DFCB-2153-C96E-D2F8-44D911ACB48F"/>
+</associations>
+</Column>
+<Column name="CODIGO_LUGAR_NACIMIENTO" id="4CE5234A-A0C0-A3B9-4E0D-6F2D10464FE3">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:26:28 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="0BBD9012-E51D-1EEA-7D50-B49B95C35225" referredColumn="4226DFCB-2153-C96E-D2F8-44D911ACB48F"/>
+</associations>
+</Column>
+<Column name="CODIGO_TIPO_USUARIO" id="D37CA482-9219-E6C8-3932-47A116B251A9">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:27:53 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="0015FF30-9607-3CA0-98A7-2F92031F09A6" referredColumn="7C3ECA4F-26D4-30E5-0A98-F0E707E74CC9"/>
+</associations>
+</Column>
+<Column name="CODIGO_EMPRESA_ACTUAL" id="93890B94-65C2-1D68-0C78-E75DD0BB166C">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:34:09 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="C8AFB42F-B07F-2202-7656-7B09F7D4B2AF" referredColumn="967BA6BE-49F7-4073-23FD-F5C07CB6A5B0"/>
+</associations>
+</Column>
+<Column name="NOMBRE" id="BF263647-8195-5146-2A38-0A72814E8A1F">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:24:16 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="APELLIDO" id="4D7592A8-A4DA-564C-8C0E-5184D3017D09">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:24:16 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="NICKNAME" id="786C1F09-343D-F9C0-5C2F-8A33F99D9381">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:24:16 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CORREO_ELECTRONICO" id="69342EC5-2B90-D45F-00D3-37216739E9CA">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:24:16 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CONTRASENA" id="425A1D8C-13A9-915B-0764-5758D37B8B44">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:24:16 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="FECHA_NACIMIENTO" id="B40EA48D-497F-A59C-D678-BEC4380C4651">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:24:16 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="TELEFONO" id="6E1CA4E7-98FA-F03C-988A-52035F1E13DC">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:24:16 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="FECHA_REGISTRO" id="68AF1652-DF9C-8A63-734A-3F8EA16A015E">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:24:16 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="FECHA_ULTIMO_INGRESO" id="C76C788D-2DF2-96E2-0A1E-3DBD225D5F82">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:24:16 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DESCRIPCION" id="2E4A32BD-6330-B231-49CD-019E580A2649">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:24:16 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="FE71DA95-EA53-C4E9-CBFC-033B500674D6" name="TBL_USUARIOS_PK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:24:16 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="2F0A8724-2513-E1D3-68AB-129938F5C078"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="851ACB58-CF1E-9CA9-F4DC-EBA007BA1419" name="TBL_USUARIOS_TBL_LUGARES_FK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:26:24 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="ACF6C67E-73B7-531F-1381-C72EA640E3B8"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="AC18DFA5-401C-2494-F294-F25695C3B160" name="TBL_USUARIOS_TBL_LUGARES_FKv2">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:26:28 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4CE5234A-A0C0-A3B9-4E0D-6F2D10464FE3"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="FECF4D73-06A8-5B53-C0AE-D31BCABCCB54" name="TBL_USUARIOS_TBL_TIPOS_USUARIOS_FK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:27:53 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D37CA482-9219-E6C8-3932-47A116B251A9"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="36C28973-C94B-A9FC-2B61-6F91E77D175F" name="TBL_USUARIOS_TBL_EMPRESAS_FK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:34:09 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="93890B94-65C2-1D68-0C78-E75DD0BB166C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

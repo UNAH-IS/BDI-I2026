@@ -1,0 +1,83 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="9CC9D1FB-D1A7-A3EF-1C0B-DCF97E2EA3A2" name="TBL_USUARIOS_X_GRUPOS">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-17 00:36:54 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<ordsAlias>table_26</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="CODIGO_GRUPO" id="F6C3F27A-BF8B-6628-8197-F41D0A807515">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-17 00:37:22 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="6B942D57-6178-0D78-34AD-6C14A05759DC" referredColumn="88D3638C-0EA4-7E48-7EE8-913E47658C4E"/>
+</associations>
+</Column>
+<Column name="CODIGO_USUARIO" id="EC9C049F-EFD4-E07E-F72D-DE83FE005F8B">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-17 00:37:26 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="8FF3B82B-D2E8-8C27-69FA-D27E52181A8E" referredColumn="2F0A8724-2513-E1D3-68AB-129938F5C078"/>
+</associations>
+</Column>
+<Column name="FECHA_REGISTRO" id="18619BAA-2DE8-4041-643E-6C6E831EE5B9">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-17 00:37:16 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="17D64FF9-C6D1-E254-8D2C-C1FC8BB6CF07" name="TBL_USUARIOS_X_GRUPOS_PK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-17 00:37:48 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F6C3F27A-BF8B-6628-8197-F41D0A807515"/>
+<colUsage columnID="EC9C049F-EFD4-E07E-F72D-DE83FE005F8B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="D8250BE6-37F1-EA2C-80EA-68DC0B4010DC" name="TBL_USUARIOS_X_GRUPOS_TBL_GRUPOS_FK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-17 00:37:22 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F6C3F27A-BF8B-6628-8197-F41D0A807515"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="D068B295-C940-A990-B208-A0602A47AAD5" name="TBL_USUARIOS_X_GRUPOS_TBL_USUARIOS_FK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-17 00:37:26 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="EC9C049F-EFD4-E07E-F72D-DE83FE005F8B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

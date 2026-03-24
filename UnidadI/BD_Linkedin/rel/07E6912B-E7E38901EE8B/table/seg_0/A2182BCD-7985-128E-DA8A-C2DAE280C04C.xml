@@ -1,0 +1,86 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="A2182BCD-7985-128E-DA8A-C2DAE280C04C" name="TBL_OFERTAS_X_HABILIDADES">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-12 00:38:55 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<ordsAlias>table_18</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="CODIGO_HABILIDAD" id="51F0C292-873A-313E-DFE5-E25DE4667BE9">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-12 00:39:29 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="F749C970-C40B-D081-9CD8-70826BF6771C" referredColumn="5ABF4B39-C808-9BC3-9281-9A7E61D81B13"/>
+</associations>
+</Column>
+<Column name="CODIGO_OFERTA_LABORAL" id="C0A7D3D7-6A4C-0DAA-6F41-86DA647781CD">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-12 00:39:34 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="430326D2-CDB3-3ACC-7EFF-9D9303D88FA5" referredColumn="507DC5FB-1097-9CB2-E5C4-2C763B10EB41"/>
+</associations>
+</Column>
+<Column name="OBLIGATORIA" id="4077786C-EC79-B75D-2E2F-DBE4D783A009">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-12 00:39:23 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT006</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="528CBC34-4EA3-62A1-29D5-426111DA8E11" name="TBL_OFERTAS_X_HABILIDADES_PK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-12 00:40:06 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C0A7D3D7-6A4C-0DAA-6F41-86DA647781CD"/>
+<colUsage columnID="51F0C292-873A-313E-DFE5-E25DE4667BE9"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="DA777CE3-668F-3BC9-131D-9E28FD8CDCE3" name="TBL_OFERTAS_X_HABILIDADES_TBL_HABILIDADES_FK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-12 00:39:29 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="51F0C292-873A-313E-DFE5-E25DE4667BE9"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="B08D6971-FF3E-1AF8-60B4-C5319CFD4DFD" name="TBL_OFERTAS_X_HABILIDADES_TBL_OFERTAS_LABORALES_FK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-12 00:39:34 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C0A7D3D7-6A4C-0DAA-6F41-86DA647781CD"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

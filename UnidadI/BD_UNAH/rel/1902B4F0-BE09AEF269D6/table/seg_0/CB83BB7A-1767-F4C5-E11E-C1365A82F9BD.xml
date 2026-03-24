@@ -1,0 +1,95 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="CB83BB7A-1767-F4C5-E11E-C1365A82F9BD" name="TBL_PERIODOS">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-05 00:49:50 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<ordsAlias>table_19</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="CODIGO_PERIODO" id="19826BDB-9F6D-C0E5-A034-2F21C382B7A2">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-05 00:50:43 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="NUMERO_PERIODO" id="B41AB0C1-9C5E-F0A0-F5D3-71E715A9BA49">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-05 00:50:43 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="FECHA_INICIO" id="BA40BF3F-EA51-D110-EB68-0B36A24DF393">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-05 00:50:43 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="FECHA_FIN" id="0FE9127F-9BAC-C3FE-F9F8-9D225F4983A3">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-05 00:50:43 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DIAS_FERIADO" id="BD6CD750-204C-2152-B4A9-AD4AFE0625B0">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-05 00:50:43 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CODIGO_TIPO_PERIODO" id="7ED22921-9A2C-F9E1-1B3C-AEFD50E3D2EB">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-05 00:52:31 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="2BFC9129-2328-C594-1AB8-0138925DFD61" referredColumn="67449651-625B-68DA-602E-BB1910DA4FEB"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="6686471C-50AB-CADA-A32C-5BB865E6BEAD" name="TBL_PERIODOS_PK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-05 00:50:43 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="19826BDB-9F6D-C0E5-A034-2F21C382B7A2"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="9D2C6EE1-1CA7-DB52-0B63-454B1F889E0C" name="TBL_PERIODOS_TBL_TIPOS_PERIODOS_FK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-05 00:52:31 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="7ED22921-9A2C-F9E1-1B3C-AEFD50E3D2EB"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

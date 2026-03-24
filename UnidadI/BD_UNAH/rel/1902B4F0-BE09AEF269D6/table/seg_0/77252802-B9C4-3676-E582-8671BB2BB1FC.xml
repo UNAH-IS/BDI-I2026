@@ -1,0 +1,86 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="77252802-B9C4-3676-E582-8671BB2BB1FC" name="TBL_EDIFICIOS">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-05 00:45:11 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<ordsAlias>table_17</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="CODIGO_EDIFICIO" id="537D3C5B-94CF-AC20-DDAA-2981128ADFDD">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-05 00:45:43 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CODIGO_CENTRO_REGIONAL" id="2AECEA0F-186E-71CB-709F-7C271FA1B87B">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-05 00:45:54 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="614AA91E-BEAE-2254-1DD0-5BBE3C86374B" referredColumn="4DA6C151-F536-3C64-0A83-3AF2920BFF62"/>
+</associations>
+</Column>
+<Column name="NOMBRE_EDIFICIO" id="652490AF-3CA0-8F02-EEBA-CE6AC0DD8AA9">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-05 00:45:43 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DESCRIPCION" id="6860535B-A62A-EEE6-59F5-1A6767E4ED02">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-05 00:45:43 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DIRECCION" id="4770510F-761E-D3D5-04D1-86D2B03274B5">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-05 00:45:43 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="CC4FECCA-0185-EDFA-EF23-45A95D7CC2E1" name="TBL_EDIFICIOS_PK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-05 00:45:43 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="537D3C5B-94CF-AC20-DDAA-2981128ADFDD"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="EC9F4393-7BC0-D10B-16B5-ADC580713B7C" name="TBL_EDIFICIOS_TBL_CENTROS_REGIONALES_FK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-05 00:45:54 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="2AECEA0F-186E-71CB-709F-7C271FA1B87B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

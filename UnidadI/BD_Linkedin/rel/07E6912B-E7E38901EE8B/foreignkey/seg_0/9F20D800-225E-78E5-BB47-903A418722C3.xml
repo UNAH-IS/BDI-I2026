@@ -1,0 +1,16 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="9F20D800-225E-78E5-BB47-903A418722C3" containerWithKeyObject="135B1A41-A217-0A8C-13EC-0041B3EC2603" localFKIndex="AA8345AD-9430-172D-1E4C-E4ED3EA4084E" name="TBL_CONEXION_TBL_ESTADOS_CONEXIONES_FK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-17 00:30:31 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<referredTableLongName>TBL_ESTADOS_CONEXIONES</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>027335C6-6F9C-6555-7F6B-1F93D353DA54</referredTableID>
+<keyObject>8F9AD872-77A9-5968-D55F-519B2E049CF7</keyObject>
+<referredKeyID>8F9AD872-77A9-5968-D55F-519B2E049CF7</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>CODIGO_ESTADO_CONEXION</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

@@ -1,0 +1,116 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="BFC079EF-3308-CDEF-61C9-AC4D84C10BD7" name="TBL_APROBACIONES_HABILIDADES">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-12 00:22:19 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<ordsAlias>table_16</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="CODIGO_USUARIO" id="3357681B-5956-4842-0CED-A512A90750A3">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-12 00:23:27 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="1416A7C8-A355-384F-6C16-3EEB3BBDE2DD" referredColumn="2F0A8724-2513-E1D3-68AB-129938F5C078"/>
+</associations>
+</Column>
+<Column name="CODIGO_HABILIDAD" id="3922AA81-F619-1719-E553-711EE942107F">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-12 00:23:36 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="806CA6CF-6C22-EEB9-B007-BFDC585BB496" referredColumn="5ABF4B39-C808-9BC3-9281-9A7E61D81B13"/>
+</associations>
+</Column>
+<Column name="CODIGO_USUARIO_APRUEBA" id="4C5BE5A0-5ACD-1B12-704E-FB433F17CC2C">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-12 00:23:47 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="FC165E25-15B7-474E-16ED-53FA67A1F619" referredColumn="2F0A8724-2513-E1D3-68AB-129938F5C078"/>
+</associations>
+</Column>
+<Column name="FECHA_APROBACION" id="0357E179-B5AA-E5B4-3AD2-2E0818BD5972">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-12 00:23:17 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="0BE4DDAA-77D0-704D-12DD-F7E169030422" name="TBL_APROBACIONES_HABILIDADES_PK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-12 00:27:43 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="3357681B-5956-4842-0CED-A512A90750A3"/>
+<colUsage columnID="3922AA81-F619-1719-E553-711EE942107F"/>
+<colUsage columnID="4C5BE5A0-5ACD-1B12-704E-FB433F17CC2C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="ABD16AF7-495B-BD69-286E-00849D531342" name="TBL_APROBACIONES_HABILIDADES_TBL_USUARIOS_FK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-12 00:23:27 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="3357681B-5956-4842-0CED-A512A90750A3"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="1ED9B0A9-E41B-17C1-8BEB-2A3BAFA53B5E" name="TBL_APROBACIONES_HABILIDADES_TBL_HABILIDADES_FK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-12 00:23:36 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="3922AA81-F619-1719-E553-711EE942107F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="C48C3D22-A3E6-892B-23B1-0C9A64F236F0" name="TBL_APROBACIONES_HABILIDADES_TBL_USUARIOS_FKv2">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-12 00:23:47 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4C5BE5A0-5ACD-1B12-704E-FB433F17CC2C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="TBL_APROBACIONES_HABILIDADES_CK_1" directorySegmentName="seg_0" id="0EA9052E-64D7-12E8-C9C7-D73AFC004376">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-12 00:29:06 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<rule><![CDATA[CODIGO_USUARIO != CODIGO_USUARIO_APRUEBA]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>

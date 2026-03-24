@@ -1,0 +1,16 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="A639CD2F-9988-380D-C6BD-06DF1B5A6CBB" containerWithKeyObject="9AAE19F7-7D9F-A17F-271D-B5A6C1B28C34" localFKIndex="5C584521-FD7B-DDD1-A11D-78FBCF91BDCE" name="TBL_MAESTROS_TBL_JORNADAS_FK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-05 00:43:20 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<referredTableLongName>TBL_JORNADAS</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>B40AA029-B60C-413B-9C6A-3A246819B81B</referredTableID>
+<keyObject>0BED9221-FBB0-5D3B-ACBC-14F7D577C212</keyObject>
+<referredKeyID>0BED9221-FBB0-5D3B-ACBC-14F7D577C212</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>CODIGO_JORNADA</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

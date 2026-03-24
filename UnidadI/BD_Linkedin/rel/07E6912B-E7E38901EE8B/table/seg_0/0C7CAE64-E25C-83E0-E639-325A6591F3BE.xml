@@ -1,0 +1,80 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="0C7CAE64-E25C-83E0-E639-325A6591F3BE" name="TBL_RECONOCIMIENTOS">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:44:09 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<ordsAlias>table_12</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="CODIGO_RECONOCIMIENTO" id="4AFD3D1A-F70E-9A92-B41D-59F6498C3E30">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:45:50 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="20E84733-B187-4AC0-0E7C-A919356BF83C" referredColumn="0C9F58A3-03DF-75D9-9565-C2171327A17D"/>
+</associations>
+</Column>
+<Column name="CODIGO_TIPO_RECONOCIMIENTO" id="66DC64BE-D2A3-1ED2-173D-DAFED578DC27">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:45:37 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="76E9C8DB-5CD4-F809-C831-43CE128F8DED" referredColumn="24CE77C1-1D88-8548-137F-41F52F28DFDD"/>
+</associations>
+</Column>
+<Column name="DESCRIPCION" id="995E07E6-5CD1-617B-B7C0-AD2B169AC1B4">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:44:42 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="864342D5-59CB-694D-01CA-33EE827C2802" name="TBL_RECONOCIMIENTOS_PK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:46:40 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4AFD3D1A-F70E-9A92-B41D-59F6498C3E30"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="FCD9C61D-D751-F8A6-22A3-789422A39E8B" name="TBL_RECONOCIMIENTOS_TBL_TIPOS_RECONOCIMIENTOS_FK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:45:37 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="66DC64BE-D2A3-1ED2-173D-DAFED578DC27"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="C34F6FB0-8445-FEDC-F159-232485A6877F" name="TBL_RECONOCIMIENTOS_TBL_LOGROS_FK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:45:50 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4AFD3D1A-F70E-9A92-B41D-59F6498C3E30"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

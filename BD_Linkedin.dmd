@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="BD_Linkedin" id="C79B4393-5479-8F02-9EBF-3806F1316257" version="3.5">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:19:54 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>C79B4393-5479-8F02-9EBF-3806F1316257</designId>
+</OSDM_Design>

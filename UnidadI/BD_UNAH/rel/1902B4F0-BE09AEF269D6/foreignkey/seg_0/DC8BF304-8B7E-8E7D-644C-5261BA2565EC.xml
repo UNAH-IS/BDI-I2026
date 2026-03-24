@@ -1,0 +1,16 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="DC8BF304-8B7E-8E7D-644C-5261BA2565EC" containerWithKeyObject="B1BB352B-5EAD-233A-0354-51EFAD976183" localFKIndex="85459D3A-F86A-A3F2-9C4B-14477B11219B" name="TBL_SECCIONES_TBL_MODALIDADES_FK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-05 00:48:47 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<referredTableLongName>TBL_MODALIDADES</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>291D4FE4-635E-AB0A-586A-C55E1DD44FFF</referredTableID>
+<keyObject>B9530D23-FFBE-8AF8-A0A2-6AF462E4790C</keyObject>
+<referredKeyID>B9530D23-FFBE-8AF8-A0A2-6AF462E4790C</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>CODIGO_MODALIDAD</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

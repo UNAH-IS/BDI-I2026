@@ -1,0 +1,16 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="A1DB4157-7AB5-3A22-3F76-7FA00DAB1EAE" containerWithKeyObject="7637B5EC-27C1-E7E1-09BE-98637D21E22A" localFKIndex="5D8F38D2-F411-FD8D-1B14-02276F3A027E" name="TBL_EMPLEADOS_TBL_LUGARES_FKv2">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-03 00:43:41 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<referredTableLongName>TBL_LUGARES</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>50B7334C-6428-D77E-A30E-C2B3B26A5D40</referredTableID>
+<keyObject>59DEF7DA-2C24-B413-F152-EB4DA695A5E0</keyObject>
+<referredKeyID>59DEF7DA-2C24-B413-F152-EB4DA695A5E0</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>CODIGO_LUGAR</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

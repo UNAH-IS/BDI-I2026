@@ -1,0 +1,101 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="98FA5F32-9C8F-727C-8905-C7CD9C8EA48D" name="TBL_CARRERAS_X_ALUMNO">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-03 00:18:03 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<ordsAlias>table_5</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="CODIGO_CARRERA" id="6D687B48-B463-79F6-0BDD-4C5718B176FD">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-03 00:18:38 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="71E9F35B-E8F2-E386-52F5-4370A6A25CF0" referredColumn="9BFA64C3-D203-01B8-3552-8AAB656802AC"/>
+</associations>
+</Column>
+<Column name="CUENTA" id="29A4878F-C816-61C7-4204-7BA25771AC6E">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-03 00:18:44 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="A9B9BFD3-908D-133C-2FEE-20C1E05D812B" referredColumn="E4A1BCE4-136D-59E3-C203-E99366A4C442"/>
+</associations>
+</Column>
+<Column name="PROMEDIO" id="4B0FF480-4BCB-3A98-E8EF-9444B8DB6D31">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-03 00:22:21 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CANTIDAD_CLASES_APROBADAS" id="33510616-57BC-2ABC-44DC-1445359D5709">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-03 00:22:21 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="FECHA_REGISTRO" id="709BAB34-128F-3D2E-E75A-EC16A375435A">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-03 00:22:21 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="186421BC-49FF-9A91-63F2-B530F0EF04B2" name="TBL_CARRERAS_X_ALUMNO_PK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-03 00:22:21 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="6D687B48-B463-79F6-0BDD-4C5718B176FD"/>
+<colUsage columnID="29A4878F-C816-61C7-4204-7BA25771AC6E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="EDD68273-88A8-8365-EEFF-0580AA50C978" name="TBL_CARRERAS_X_ALUMNO_TBL_CARRERAS_FK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-03 00:18:38 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="6D687B48-B463-79F6-0BDD-4C5718B176FD"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="01927D3B-059D-5626-8186-F3650E9E238A" name="TBL_CARRERAS_X_ALUMNO_TBL_ALUMNOS_FK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-03 00:18:44 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="29A4878F-C816-61C7-4204-7BA25771AC6E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,89 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="DA275C9A-2C42-2AA4-F919-CB7856646915" name="TBL_CERTIFICADOS">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:41:17 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<ordsAlias>table_10</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="CODIGO_CERTIFICADO" id="880BA7D3-A49A-99E7-98D2-401A51659831">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:43:18 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="1416303C-8D52-09B4-A2DC-4D34286D1D44" referredColumn="0C9F58A3-03DF-75D9-9565-C2171327A17D"/>
+</associations>
+</Column>
+<Column name="CODIGO_MODALIDAD" id="A0395C41-87B6-C8F7-8BA2-0CD0BDBD623E">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:43:03 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="9E035A7E-671C-EF31-667C-B2102F6EC24C" referredColumn="D79F2005-0098-F941-8F59-B129696D92EB"/>
+</associations>
+</Column>
+<Column name="TEMATICA" id="8820552E-9899-0C8E-6339-2B9D48A17FC3">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:42:29 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DURACION_HORAS" id="3AAC4A97-280D-010B-12B4-905DF62ACCC5">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:42:29 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="57C36918-BB59-EB92-1785-0F21C85BD173" name="TBL_CERTIFICADOS_PK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:43:35 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="880BA7D3-A49A-99E7-98D2-401A51659831"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="5F4BFD9F-46F8-373A-2A80-6EC8ED84FFF9" name="TBL_CERTIFICADOS_TBL_MODALIDAD_CERTIFICADO_FK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:43:03 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A0395C41-87B6-C8F7-8BA2-0CD0BDBD623E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="31988F48-9E9A-1048-35CC-B06C1C22740E" name="TBL_CERTIFICADOS_TBL_LOGROS_FK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:43:18 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="880BA7D3-A49A-99E7-98D2-401A51659831"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

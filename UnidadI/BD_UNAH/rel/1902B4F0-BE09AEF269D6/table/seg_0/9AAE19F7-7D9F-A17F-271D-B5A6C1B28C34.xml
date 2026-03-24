@@ -1,0 +1,106 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="9AAE19F7-7D9F-A17F-271D-B5A6C1B28C34" name="TBL_MAESTROS">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-05 00:39:21 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<ordsAlias>table_14</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="CODIGO_MAESTRO" id="BBFA908D-6162-0031-7305-B54071662BB3">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-05 00:40:06 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="CD3DD7FC-0ECC-73D5-186B-ED8BF8D3804C" referredColumn="4EC153A7-A8B2-E928-525F-E600F5C3B5DB"/>
+</associations>
+</Column>
+<Column name="CODIGO_TITULARIDAD" id="5809CA17-FD9B-4C1F-29D9-3F9BD88691AE">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-05 00:43:14 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="9FBE2CAE-5FCA-D9AD-8751-1D45401980FC" referredColumn="5DC964D2-5E82-2FE2-A759-201C237BFB72"/>
+</associations>
+</Column>
+<Column name="CODIGO_JORNADA" id="EE0BBF4E-8416-4B9C-87FF-993D3936FFD8">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-05 00:43:20 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="A639CD2F-9988-380D-C6BD-06DF1B5A6CBB" referredColumn="D54F714F-71CE-B6C6-1E2F-FBB9F9DDB9B1"/>
+</associations>
+</Column>
+<Column name="LIMITE_UV" id="3C5ABC4C-567A-772B-5B27-E6531AB2F06F">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-05 00:39:50 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="6FA71EBB-021C-DE40-B28C-0192255C4960" name="TBL_MAESTROS_PK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-05 00:40:37 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="BBFA908D-6162-0031-7305-B54071662BB3"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="72E5C1BA-9CC8-81BD-0CF7-CC69F2C247B1" name="TBL_MAESTROS_TBL_EMPLEADOS_FK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-05 00:40:06 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="BBFA908D-6162-0031-7305-B54071662BB3"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="74AD9386-734D-8E1A-D873-339B26B9213F" name="TBL_MAESTROS_TBL_TITULARIDADES_FK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-05 00:43:14 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="5809CA17-FD9B-4C1F-29D9-3F9BD88691AE"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="5C584521-FD7B-DDD1-A11D-78FBCF91BDCE" name="TBL_MAESTROS_TBL_JORNADAS_FK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-05 00:43:20 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="EE0BBF4E-8416-4B9C-87FF-993D3936FFD8"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

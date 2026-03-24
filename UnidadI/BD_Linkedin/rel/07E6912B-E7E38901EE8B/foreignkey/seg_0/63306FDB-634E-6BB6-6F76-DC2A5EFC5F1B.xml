@@ -1,0 +1,16 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="63306FDB-634E-6BB6-6F76-DC2A5EFC5F1B" containerWithKeyObject="4193C9CF-E826-3EDD-FCDD-7ED0AB0EFA96" localFKIndex="6E9003AD-5F88-1D76-2A58-6644E081E99F" name="TBL_HABILIDADES_X_USUARIO_TBL_USUARIOS_FK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-12 00:20:12 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<referredTableLongName>TBL_USUARIOS</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>20DBB388-2B00-19F8-7EBB-F938BF7A2E92</referredTableID>
+<keyObject>FE71DA95-EA53-C4E9-CBFC-033B500674D6</keyObject>
+<referredKeyID>FE71DA95-EA53-C4E9-CBFC-033B500674D6</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>CODIGO_USUARIO</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

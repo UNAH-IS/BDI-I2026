@@ -1,0 +1,16 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="EC0ACE3F-B458-C18B-23FB-B66EC66DEBC0" containerWithKeyObject="7AD76934-3A56-B69E-98AC-1DC16FE950D8" localFKIndex="D7933CE9-4A5D-9B25-475A-E612D829CDB9" name="TBL_HISTORIAL_TBL_OBSERVACIONES_CALIFICACION_FK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-10 00:27:21 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<referredTableLongName>TBL_OBSERVACIONES_CALIFICACION</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>DC48720C-EF8A-D2B8-79D5-B5519EB5358F</referredTableID>
+<keyObject>0CDF39D0-BAD9-84B4-64E8-580435BB9BDD</keyObject>
+<referredKeyID>0CDF39D0-BAD9-84B4-64E8-580435BB9BDD</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>CODIGO_OBSERVACION</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

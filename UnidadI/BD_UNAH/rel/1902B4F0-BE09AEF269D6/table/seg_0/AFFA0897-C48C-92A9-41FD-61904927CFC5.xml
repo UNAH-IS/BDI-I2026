@@ -1,0 +1,44 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="AFFA0897-C48C-92A9-41FD-61904927CFC5" name="TBL_TITULARIDADES">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-05 00:42:09 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<ordsAlias>table_15</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="CODIGO_TITULARIDAD" id="5DC964D2-5E82-2FE2-A759-201C237BFB72">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-05 00:42:38 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="NOMBRE_TITULARIDAD" id="1A493A75-6852-C19C-4085-949DEC13C842">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-05 00:42:38 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="4E72808E-EA7F-200B-FE05-EAB861E2E766" name="TBL_TITULARIDADES_PK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-05 00:42:38 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="5DC964D2-5E82-2FE2-A759-201C237BFB72"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

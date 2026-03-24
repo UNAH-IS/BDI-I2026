@@ -1,0 +1,53 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="291D4FE4-635E-AB0A-586A-C55E1DD44FFF" name="TBL_MODALIDADES">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-05 00:48:13 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<ordsAlias>table_18</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="CODIGO_MODALIDAD" id="C7D00771-405E-184C-8F8E-5CE8017F907F">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-05 00:48:42 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="NOMBRE_MODALIDAD" id="8422BC3B-C855-F219-7148-C01B3ECE8313">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-05 00:48:42 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DESCRIPCION" id="02A73B9A-B213-C0E6-A981-DEF78D9DD46B">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-05 00:48:42 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="B9530D23-FFBE-8AF8-A0A2-6AF462E4790C" name="TBL_MODALIDADES_PK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-05 00:48:42 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C7D00771-405E-184C-8F8E-5CE8017F907F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

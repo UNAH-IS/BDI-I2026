@@ -1,0 +1,16 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="FB56007C-809B-E759-B5A1-5C3ED5A6DA77" containerWithKeyObject="7AD76934-3A56-B69E-98AC-1DC16FE950D8" localFKIndex="378F078D-ADFC-F5B2-8E45-6D93112E0B9F" name="TBL_HISTORIAL_TBL_MAESTROS_FK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-10 00:25:18 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<referredTableLongName>TBL_MAESTROS</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>9AAE19F7-7D9F-A17F-271D-B5A6C1B28C34</referredTableID>
+<keyObject>6FA71EBB-021C-DE40-B28C-0192255C4960</keyObject>
+<referredKeyID>6FA71EBB-021C-DE40-B28C-0192255C4960</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>CODIGO_MAESTRO</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

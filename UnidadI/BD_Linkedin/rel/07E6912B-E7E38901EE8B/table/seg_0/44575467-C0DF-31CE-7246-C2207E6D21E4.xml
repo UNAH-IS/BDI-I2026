@@ -1,0 +1,108 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="44575467-C0DF-31CE-7246-C2207E6D21E4" name="TBL_EMPRESAS_X_USUARIO">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:31:02 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<ordsAlias>table_6</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="CODIGO_USUARIO" id="DD60C4AB-22DB-B651-F8DB-32C377D61397">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:33:03 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="7D880BB6-F7D4-5592-9049-067798B1348D" referredColumn="2F0A8724-2513-E1D3-68AB-129938F5C078"/>
+</associations>
+</Column>
+<Column name="CODIGO_EMPRESA" id="D4051B63-A119-D7E0-0B1C-D97DB55D3B40">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:33:08 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="D5CADEF6-8BCF-FD97-10DA-755AD068F19C" referredColumn="967BA6BE-49F7-4073-23FD-F5C07CB6A5B0"/>
+</associations>
+</Column>
+<Column name="FECHA_INICIO" id="FCA8CB64-54D0-F590-6605-8332F29194CF">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:32:53 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="FECHA_FIN" id="0166B54C-533D-C313-355A-D67CF634569F">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:32:53 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="APROBADO" id="4BAA1452-53A4-7A13-64D9-9CAF6D466008">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-12 00:34:11 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT006</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="9E610E34-A507-6EFD-5D09-D0403F6ED1D9" name="TBL_EMPRESAS_X_USUARIO_PK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:33:41 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D4051B63-A119-D7E0-0B1C-D97DB55D3B40"/>
+<colUsage columnID="DD60C4AB-22DB-B651-F8DB-32C377D61397"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="B6B937FA-C7E0-313B-694E-466131751CEF" name="TBL_EMPRESAS_X_USUARIO_TBL_USUARIOS_FK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:33:03 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="DD60C4AB-22DB-B651-F8DB-32C377D61397"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="763D6B02-A02A-5FC0-E4F7-4C4DA983015F" name="TBL_EMPRESAS_X_USUARIO_TBL_EMPRESAS_FK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:33:08 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D4051B63-A119-D7E0-0B1C-D97DB55D3B40"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,16 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="614AA91E-BEAE-2254-1DD0-5BBE3C86374B" containerWithKeyObject="77252802-B9C4-3676-E582-8671BB2BB1FC" localFKIndex="EC9F4393-7BC0-D10B-16B5-ADC580713B7C" name="TBL_EDIFICIOS_TBL_CENTROS_REGIONALES_FK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-05 00:45:54 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<referredTableLongName>TBL_CENTROS_REGIONALES</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>5288F8CE-C0B5-32E2-72CD-5322D90D855A</referredTableID>
+<keyObject>3E897331-1431-1996-CC0C-3E714F7BD0D3</keyObject>
+<referredKeyID>3E897331-1431-1996-CC0C-3E714F7BD0D3</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>CODIGO_CENTRO_REGIONAL</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

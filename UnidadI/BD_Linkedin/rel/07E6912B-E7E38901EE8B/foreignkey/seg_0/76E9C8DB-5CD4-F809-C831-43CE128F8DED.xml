@@ -1,0 +1,16 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="76E9C8DB-5CD4-F809-C831-43CE128F8DED" containerWithKeyObject="0C7CAE64-E25C-83E0-E639-325A6591F3BE" localFKIndex="FCD9C61D-D751-F8A6-22A3-789422A39E8B" name="TBL_RECONOCIMIENTOS_TBL_TIPOS_RECONOCIMIENTOS_FK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:45:37 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<referredTableLongName>TBL_TIPOS_RECONOCIMIENTOS</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>A5C15BDE-8E0D-E208-E98A-C74301EE06BD</referredTableID>
+<keyObject>E0476834-BB9D-2E3E-F6C3-944D25FFC7B7</keyObject>
+<referredKeyID>E0476834-BB9D-2E3E-F6C3-944D25FFC7B7</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>CODIGO_TIPO_RECONOCIMIENTO</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

@@ -1,0 +1,16 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="20E84733-B187-4AC0-0E7C-A919356BF83C" containerWithKeyObject="0C7CAE64-E25C-83E0-E639-325A6591F3BE" localFKIndex="C34F6FB0-8445-FEDC-F159-232485A6877F" name="TBL_RECONOCIMIENTOS_TBL_LOGROS_FK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:45:50 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<referredTableLongName>TBL_LOGROS</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>B8CA16BB-03E1-C7E8-DF75-56D79E2EF3B3</referredTableID>
+<keyObject>69FF1A4E-EDF8-FB8A-78CD-CE88D36379B9</keyObject>
+<referredKeyID>69FF1A4E-EDF8-FB8A-78CD-CE88D36379B9</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>CODIGO_LOGRO</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

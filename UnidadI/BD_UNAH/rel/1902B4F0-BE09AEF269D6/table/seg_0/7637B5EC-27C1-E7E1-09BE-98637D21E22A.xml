@@ -1,0 +1,243 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="7637B5EC-27C1-E7E1-09BE-98637D21E22A" name="TBL_EMPLEADOS">
+<createdBy>erick</createdBy>
+<createdTime>2026-01-29 00:41:19 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<ordsAlias>table_2</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="CODIGO_EMPLEADO" id="4EC153A7-A8B2-E928-525F-E600F5C3B5DB">
+<createdBy>erick</createdBy>
+<createdTime>2026-01-29 00:43:13 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CODIGO_CENTRO_REGIONAL" id="155F760C-D892-D6BF-2989-C909968762F4">
+<createdBy>erick</createdBy>
+<createdTime>2026-01-29 00:45:40 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="44DED879-505D-EEA1-CD88-EB12BBAD4686" referredColumn="4DA6C151-F536-3C64-0A83-3AF2920BFF62"/>
+</associations>
+</Column>
+<Column name="CODIGO_TIPO_EMPLEADO" id="23342BD3-A185-0697-8081-CF6595D21CB2">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-03 00:27:10 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="AB8D5E81-0EBA-95A4-5567-52DB20C75667" referredColumn="39E0C403-987E-4ECC-3BA3-1470D13C86C0"/>
+</associations>
+</Column>
+<Column name="CODIGO_CARGO" id="53AFCF68-BDA2-89A1-FAC3-51E7A14A3EDE">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-03 00:29:14 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="9FFAC2D3-CA8C-2C4D-4373-1705D7A18637" referredColumn="1D341743-3C0B-FB93-336D-338555C289A7"/>
+</associations>
+</Column>
+<Column name="CODIGO_EMPLEADO_SUPERIOR" id="B97963F5-D7AD-FBFB-85AB-09ABDED6DA05">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-03 00:36:33 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="6BAD03ED-D703-20B2-7FB1-970B5AEA135F" referredColumn="4EC153A7-A8B2-E928-525F-E600F5C3B5DB"/>
+</associations>
+</Column>
+<Column name="NOMBRE" id="02C5FB8A-576B-12FC-9E12-636529F57162">
+<createdBy>erick</createdBy>
+<createdTime>2026-01-29 00:43:13 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="APELLIDO" id="91881B2A-58BC-7CD7-DDF5-D37072B3C032">
+<createdBy>erick</createdBy>
+<createdTime>2026-01-29 00:43:13 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="FECHA_NACIMIENTO" id="9E6F2997-3DBB-6A74-230F-3AA06CEED973">
+<createdBy>erick</createdBy>
+<createdTime>2026-01-29 00:43:13 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="GENERO" id="90C4E51A-53A9-282F-4CCF-D2648443C694">
+<createdBy>erick</createdBy>
+<createdTime>2026-01-29 00:43:13 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="IDENTIDAD" id="E3C504C6-E6AF-1CA2-BF23-7077DAA3071B">
+<createdBy>erick</createdBy>
+<createdTime>2026-01-29 00:43:13 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CORREO" id="4D89AD26-3634-1A08-7A06-6CD3C07BE461">
+<createdBy>erick</createdBy>
+<createdTime>2026-01-29 00:43:13 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="SUELDO" id="CDCA555D-8BB4-B6B2-5605-1382A0D38F3B">
+<createdBy>erick</createdBy>
+<createdTime>2026-01-29 00:43:13 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CODIGO_LUGAR_NACIMIENTO" id="C92F42B4-6E1D-E0F6-642E-EC70BABAA731">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-03 00:43:36 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="2AFB086B-F871-20E1-058F-F91103250F0D" referredColumn="E888DA66-D00D-1D5B-046C-47FFB51BE7AE"/>
+</associations>
+</Column>
+<Column name="CODIGO_LUGAR_RESIDENCIA" id="5333A6BA-E3F7-5AC0-E3F0-3074D11EC10E">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-03 00:43:41 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="A1DB4157-7AB5-3A22-3F76-7FA00DAB1EAE" referredColumn="E888DA66-D00D-1D5B-046C-47FFB51BE7AE"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="7B7DBB3E-01A7-B474-D6F0-6C612F699DC9" name="TBL_EMPLEADOS_PK">
+<createdBy>erick</createdBy>
+<createdTime>2026-01-29 00:43:13 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4EC153A7-A8B2-E928-525F-E600F5C3B5DB"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="E0C66447-CEDF-A370-FF12-D6C97BC40E82" name="EMP_CENT_REG_FK">
+<createdBy>erick</createdBy>
+<createdTime>2026-01-29 00:45:40 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="155F760C-D892-D6BF-2989-C909968762F4"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="140B232A-F1A0-2A99-FCC8-60B216A12683" name="TBL_EMPLEADOS_TBL_TIPOS_EMPLEADOS_FK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-03 00:27:10 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="23342BD3-A185-0697-8081-CF6595D21CB2"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="B7002FDE-AB96-BB36-EFC3-16A31193FE73" name="EMP_CAR_FK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-03 00:29:14 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="53AFCF68-BDA2-89A1-FAC3-51E7A14A3EDE"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="AC8CDA23-7554-E26D-E9E7-E28E3F3855F9" name="TBL_EMPLEADOS_TBL_EMPLEADOS_FK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-03 00:36:33 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="B97963F5-D7AD-FBFB-85AB-09ABDED6DA05"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="D8F515E6-0846-7DB2-E353-DC0BC62A6F73" name="TBL_EMPLEADOS_TBL_LUGARES_FK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-03 00:43:36 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C92F42B4-6E1D-E0F6-642E-EC70BABAA731"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="5D8F38D2-F411-FD8D-1B14-02276F3A027E" name="TBL_EMPLEADOS_TBL_LUGARES_FKv2">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-03 00:43:41 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="5333A6BA-E3F7-5AC0-E3F0-3074D11EC10E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

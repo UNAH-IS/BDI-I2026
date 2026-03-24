@@ -1,0 +1,129 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="50B7334C-6428-D77E-A30E-C2B3B26A5D40" name="TBL_LUGARES">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-03 00:39:35 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<ordsAlias>table_8</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="CODIGO_LUGAR" id="E888DA66-D00D-1D5B-046C-47FFB51BE7AE">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-03 00:40:11 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CODIGO_LUGAR_PADRE" id="6BC62B9D-D3C2-8A36-D8DE-A55FE59F5E2D">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-03 00:40:20 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="593843AD-1E3F-1B21-67DC-5B6C9FE0771A" referredColumn="E888DA66-D00D-1D5B-046C-47FFB51BE7AE"/>
+</associations>
+</Column>
+<Column name="CODIGO_TIPO_LUGAR" id="DCB81D2B-2250-8D05-547A-9167C34DC750">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-03 00:41:15 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="1D985634-393F-CF47-240F-884AE1C70ECF" referredColumn="70B11BC4-DF4C-5E8A-A56B-74BAB6773FB4"/>
+</associations>
+</Column>
+<Column name="NOMBRE_LUGAR" id="0614F66F-15D8-510C-416E-487AA8A3F338">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-03 00:40:11 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LONGITUD" id="33A2D09C-E210-68F7-B60D-2DE33F34B26A">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-03 00:40:11 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LATITUD" id="7EEE4C85-238F-FD33-C6BE-69559EABD1DE">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-03 00:40:11 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ALTITUD" id="16F38C38-0186-7D4B-2E77-5B76B8930D21">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-03 00:40:11 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CANTIDAD_HABITANTES" id="A6BC10BC-459C-19EC-3C20-4A845E6F5FE5">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-03 00:40:11 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="59DEF7DA-2C24-B413-F152-EB4DA695A5E0" name="TBL_LUGARES_PK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-03 00:40:11 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E888DA66-D00D-1D5B-046C-47FFB51BE7AE"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="79FE7914-4884-F32F-8433-9849C669A951" name="TBL_LUGARES_TBL_LUGARES_FK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-03 00:40:20 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="6BC62B9D-D3C2-8A36-D8DE-A55FE59F5E2D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="68679655-2698-C1DC-0202-8E00D0E74782" name="TBL_LUGARES_TBL_TIPOS_LUGARES_FK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-03 00:41:15 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="DCB81D2B-2250-8D05-547A-9167C34DC750"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

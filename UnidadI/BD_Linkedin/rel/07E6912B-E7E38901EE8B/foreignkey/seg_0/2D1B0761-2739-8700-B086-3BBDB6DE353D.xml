@@ -1,0 +1,16 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="2D1B0761-2739-8700-B086-3BBDB6DE353D" containerWithKeyObject="CE61FDAF-30E6-64F8-F744-E8CFED2AFA39" localFKIndex="7C695F9A-A73C-2E63-4B73-E2E4E997D562" name="TBL_COMENTARIOS_TBL_PUBLICACIONES_FK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-17 00:18:57 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<referredTableLongName>TBL_PUBLICACIONES</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>275710E2-B8AE-2390-7E51-A8BFDC63ECCD</referredTableID>
+<keyObject>3A46BD00-F524-777B-C771-684774DFC0EC</keyObject>
+<referredKeyID>3A46BD00-F524-777B-C771-684774DFC0EC</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>CODIGO_PUBLICACION</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

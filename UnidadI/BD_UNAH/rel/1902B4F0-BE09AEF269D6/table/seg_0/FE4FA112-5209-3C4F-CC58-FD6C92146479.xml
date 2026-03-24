@@ -1,0 +1,44 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="FE4FA112-5209-3C4F-CC58-FD6C92146479" name="TBL_ESTADOS_MATRICULA">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-10 00:18:14 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<ordsAlias>table_22</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="CODIGO_ESTADO_MATRICULA" id="A44815D0-43EB-6896-4106-DF2EDF4F7894">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-10 00:18:49 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ESTADO_MATRICULA" id="942D22FA-45E5-0216-5C34-CBCC2066A4E2">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-10 00:18:49 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="48AAA960-6EBC-B963-F8C0-824C188643CC" name="TBL_ESTADOS_MATRICULA_PK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-10 00:18:49 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A44815D0-43EB-6896-4106-DF2EDF4F7894"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

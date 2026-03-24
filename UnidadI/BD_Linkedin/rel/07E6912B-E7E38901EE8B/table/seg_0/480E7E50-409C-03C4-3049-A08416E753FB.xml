@@ -1,0 +1,44 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="480E7E50-409C-03C4-3049-A08416E753FB" name="TBL_TIPOS_USUARIOS">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:27:19 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<ordsAlias>table_4</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="CODIGO_TIPO_USUARIO" id="7C3ECA4F-26D4-30E5-0A98-F0E707E74CC9">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:27:47 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="TIPO_USUARIO" id="E6908B4A-59D1-D875-8199-723D2DE4A240">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:27:47 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="821A1CD2-190B-E5B0-AE86-31CE5878955D" name="TBL_TIPOS_USUARIOS_PK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:27:47 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="7C3ECA4F-26D4-30E5-0A98-F0E707E74CC9"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

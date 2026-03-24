@@ -1,0 +1,53 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="DC48720C-EF8A-D2B8-79D5-B5519EB5358F" name="TBL_OBSERVACIONES_CALIFICACION">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-10 00:26:17 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<ordsAlias>table_24</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="CODIGO_OBSERVACION" id="F0AA4A0D-B6FE-740D-69DE-2B288A711AC3">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-10 00:27:02 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="NOMBRE_OBSERVACION" id="7E8F326C-A7F4-7FCF-D176-FB4BDFF86782">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-10 00:27:02 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="SIGLAS" id="9187C196-D889-9E8A-584A-AF430E358DD7">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-10 00:27:02 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="0CDF39D0-BAD9-84B4-64E8-580435BB9BDD" name="TBL_OBSERVACIONES_CALIFICACION_PK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-10 00:27:14 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F0AA4A0D-B6FE-740D-69DE-2B288A711AC3"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,149 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="7AD76934-3A56-B69E-98AC-1DC16FE950D8" name="TBL_HISTORIAL">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-10 00:24:00 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<ordsAlias>table_23</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="CODIGO_HISTORIAL" id="592B0216-AB39-1243-D6DF-DD94054C63B3">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-10 00:25:08 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CODIGO_MAESTRO" id="232990B6-5AC7-3481-E9D1-965A842DC0C5">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-10 00:25:18 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="FB56007C-809B-E759-B5A1-5C3ED5A6DA77" referredColumn="BBFA908D-6162-0031-7305-B54071662BB3"/>
+</associations>
+</Column>
+<Column name="CUENTA" id="0793DD6D-EE58-E9AA-08C3-554572B3443A">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-10 00:25:29 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="75F28F83-881D-9BB2-436A-B2642AB2AE21" referredColumn="E4A1BCE4-136D-59E3-C203-E99366A4C442"/>
+</associations>
+</Column>
+<Column name="CODIGO_OBSERVACION" id="556AA89C-C238-3132-E23C-81BCEAF1EDB2">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-10 00:27:21 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="EC0ACE3F-B458-C18B-23FB-B66EC66DEBC0" referredColumn="F0AA4A0D-B6FE-740D-69DE-2B288A711AC3"/>
+</associations>
+</Column>
+<Column name="FECHA_REGISTRO" id="05BAE2BA-0D12-F643-E908-3C22E66E284B">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-10 00:25:08 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="PROMEDIO" id="BDAABB93-A915-ED39-319A-4E9C2FF2BA16">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-10 00:25:08 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CODIGO_PERIODO" id="960E9A98-7A4E-E02B-42AF-253E7805A3E9">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-10 00:28:13 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="ACDE9272-B181-DBB8-A615-D3E6C38E0EFC" referredColumn="19826BDB-9F6D-C0E5-A034-2F21C382B7A2"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="F8B5C91D-B6D1-FC24-F52E-EA5F8811DAB1" name="TBL_HISTORIAL_PK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-10 00:25:08 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="592B0216-AB39-1243-D6DF-DD94054C63B3"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="378F078D-ADFC-F5B2-8E45-6D93112E0B9F" name="TBL_HISTORIAL_TBL_MAESTROS_FK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-10 00:25:18 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="232990B6-5AC7-3481-E9D1-965A842DC0C5"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="CE672AF7-FD5E-9814-C045-193B639D8647" name="TBL_HISTORIAL_TBL_ALUMNOS_FK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-10 00:25:29 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="0793DD6D-EE58-E9AA-08C3-554572B3443A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="D7933CE9-4A5D-9B25-475A-E612D829CDB9" name="TBL_HISTORIAL_TBL_OBSERVACIONES_CALIFICACION_FK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-10 00:27:21 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="556AA89C-C238-3132-E23C-81BCEAF1EDB2"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="F2B667B4-0146-7197-BFC9-EAA7F191D3CC" name="TBL_HISTORIAL_TBL_PERIODOS_FK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-10 00:28:13 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="960E9A98-7A4E-E02B-42AF-253E7805A3E9"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

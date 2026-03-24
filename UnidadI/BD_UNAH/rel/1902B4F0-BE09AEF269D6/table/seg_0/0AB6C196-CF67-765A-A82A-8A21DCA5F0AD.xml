@@ -1,0 +1,137 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="0AB6C196-CF67-765A-A82A-8A21DCA5F0AD" name="TBL_ALUMNOS">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-03 00:16:39 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<ordsAlias>table_4</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="CUENTA" id="E4A1BCE4-136D-59E3-C203-E99366A4C442">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-03 00:17:29 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CODIGO_LUGAR_NACIMIENTO" id="82ECA014-43CF-E24F-B574-E61209885644">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-03 00:41:56 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="436EC85F-05F1-BF7C-F043-0D050092DCF0" referredColumn="E888DA66-D00D-1D5B-046C-47FFB51BE7AE"/>
+</associations>
+</Column>
+<Column name="CODIGO_LUGAR_RESIDENCIA" id="AB7EAA54-F7D0-39C5-BEB0-6AC897A77793">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-03 00:42:18 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="ABEEC10B-C473-CE57-E437-3A9A6EA63743" referredColumn="E888DA66-D00D-1D5B-046C-47FFB51BE7AE"/>
+</associations>
+</Column>
+<Column name="NOMBRE" id="39F787EB-844A-D70B-9571-044F6C972C56">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-03 00:17:29 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="APELLIDO" id="9AE8332D-7FEB-419D-D8C9-8FDBA3BDC3C4">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-03 00:17:29 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="GENERO" id="5E89C1DE-7841-64B8-C212-FB225C314372">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-03 00:17:29 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="FECHA_NACIMIENTO" id="0B6F67DA-A2D2-C0B5-6394-613991CE7757">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-03 00:17:29 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CORREO" id="A026CF65-08E7-898A-9EBF-80A2E19160CA">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-03 00:17:29 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="IDENTIDAD" id="78D6544B-FFB9-6939-5C4B-D496B0080524">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-03 00:17:29 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="8D63140A-8A85-95F2-4957-BDB211F32A71" name="TBL_ALUMNOS_PK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-03 00:17:29 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E4A1BCE4-136D-59E3-C203-E99366A4C442"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="FF013F05-042B-4FFC-4865-F3463478E810" name="TBL_ALUMNOS_TBL_LUGARES_FK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-03 00:41:56 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="82ECA014-43CF-E24F-B574-E61209885644"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="2A386900-5963-E4B2-4CB3-3AC7F03C7592" name="TBL_ALUMNOS_TBL_LUGARES_FKv2">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-03 00:42:18 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="AB7EAA54-F7D0-39C5-BEB0-6AC897A77793"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

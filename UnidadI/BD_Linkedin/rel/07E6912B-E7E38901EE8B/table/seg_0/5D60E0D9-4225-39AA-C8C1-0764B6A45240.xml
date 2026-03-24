@@ -1,0 +1,111 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="5D60E0D9-4225-39AA-C8C1-0764B6A45240" name="TBL_LUGARES">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:24:30 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<ordsAlias>table_2</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="CODIGO_LUGAR" id="4226DFCB-2153-C96E-D2F8-44D911ACB48F">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:24:57 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CODIGO_TIPO_LUGAR" id="0E47295C-5C5B-7945-165C-9EDEC6A588B7">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:25:27 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="78A518A4-544D-F789-F6B3-1B7F09025277" referredColumn="62611A12-A9EE-FCD3-C380-BEA8A1333752"/>
+</associations>
+</Column>
+<Column name="CODIGO_LUGAR_PADRE" id="A5983A06-7932-A589-00A4-53C0C1224DDF">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:25:34 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="D89AE50A-567C-19C6-AEA6-B521CC5C3879" referredColumn="4226DFCB-2153-C96E-D2F8-44D911ACB48F"/>
+</associations>
+</Column>
+<Column name=" NOMBRE_LUGAR" id="C0F77D35-A774-9B39-7ED2-DDF5DEE35531">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:24:57 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LATITUD" id="DA8B19C4-2950-5B2F-D40D-90205D2AB568">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:24:57 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LONGITUD" id="DCD71DC8-4C2A-2834-55EB-A9C7D02B1F08">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:24:57 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="DE7B2F1B-1D6C-1AE1-8235-1DC93DB5F29B" name="TBL_LUGARES_PK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:24:57 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4226DFCB-2153-C96E-D2F8-44D911ACB48F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="C91A9B5B-E645-2D91-C83D-310271CFD979" name="TBL_LUGARES_TBL_TIPOS_LUGARES_FK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:25:27 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="0E47295C-5C5B-7945-165C-9EDEC6A588B7"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="75F6D3DC-5577-41A1-4890-C57A0611A534" name="TBL_LUGARES_TBL_LUGARES_FK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:25:34 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A5983A06-7932-A589-00A4-53C0C1224DDF"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

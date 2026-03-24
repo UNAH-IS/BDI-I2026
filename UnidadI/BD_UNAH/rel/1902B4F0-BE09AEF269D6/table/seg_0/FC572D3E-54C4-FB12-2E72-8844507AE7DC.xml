@@ -1,0 +1,77 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="FC572D3E-54C4-FB12-2E72-8844507AE7DC" name="TBL_FACULTADES">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-10 00:40:19 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<ordsAlias>table_26</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="CODIGO_FACULTAD" id="B2FE15D5-F721-BEAE-9B9F-97D7AD7863B4">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-10 00:40:47 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CODIGO_DECANO" id="6E24B84D-66E9-E534-6445-FF4621F5E640">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-10 00:41:25 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="ED9514CD-DCA9-6ACF-AE09-877F4C00410E" referredColumn="4EC153A7-A8B2-E928-525F-E600F5C3B5DB"/>
+</associations>
+</Column>
+<Column name="NOMBRE_FACULTAD" id="88954F73-8017-DC16-D2CD-78A12EB63D0B">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-10 00:40:47 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DESCRIPCION" id="9D204585-8DA1-BAD8-54C9-84102DD89A01">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-10 00:40:47 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="196DE54D-64D1-053F-3104-2F1ECDF23903" name="TBL_FACULTADES_PK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-10 00:40:47 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="B2FE15D5-F721-BEAE-9B9F-97D7AD7863B4"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="4E26E1D8-5F51-7D25-D91F-909EC55087D8" name="TBL_FACULTADES_TBL_EMPLEADOS_FK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-10 00:41:25 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="6E24B84D-66E9-E534-6445-FF4621F5E640"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

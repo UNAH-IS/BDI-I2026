@@ -1,0 +1,48 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="467BBBE5-920B-9502-E5E8-81F3FC4244EC" name="TBL_PRIORIDAD">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-10 00:38:00 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<ordsAlias>table_25</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="CODIGO_PRIORIDAD" id="F98C6DB7-317E-AA95-8FE3-1F5AA2B8D23E">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-10 00:39:50 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="NOMBRE_PRIORIDAD" id="1E811E52-E88D-05FE-5DEA-854B6D4B6224">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-10 00:39:50 UTC</createdTime>
+<commentInRDBMS><![CDATA[Por ejemplo:
+Obligatoria
+Optativa
+Electiva]]></commentInRDBMS>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="7F529AAF-8266-2B72-7FEB-21E8B03C7E40" name="TBL_PRIORIDAD_PK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-10 00:39:50 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F98C6DB7-317E-AA95-8FE3-1F5AA2B8D23E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

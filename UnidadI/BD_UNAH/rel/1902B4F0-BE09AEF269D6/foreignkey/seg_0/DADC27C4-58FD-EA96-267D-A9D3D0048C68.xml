@@ -1,0 +1,16 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="DADC27C4-58FD-EA96-267D-A9D3D0048C68" containerWithKeyObject="B1BB352B-5EAD-233A-0354-51EFAD976183" localFKIndex="B6FC83C5-D4AF-11B5-E9EF-5291438A8F97" name="TBL_SECCIONES_TBL_ASIGNATURAS_FK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-05 00:26:01 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<referredTableLongName>TBL_ASIGNATURAS</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>E7CC9476-C572-D34C-F181-BFB66282A050</referredTableID>
+<keyObject>3D3F0934-866A-A1E9-07C5-7806C9578A37</keyObject>
+<referredKeyID>3D3F0934-866A-A1E9-07C5-7806C9578A37</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>CODIGO_ASIGNATURA</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

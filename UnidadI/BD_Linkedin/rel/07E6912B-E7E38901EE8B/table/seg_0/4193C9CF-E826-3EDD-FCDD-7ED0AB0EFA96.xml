@@ -1,0 +1,103 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="4193C9CF-E826-3EDD-FCDD-7ED0AB0EFA96" name="TBL_HABILIDADES_X_USUARIO">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-12 00:19:20 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<ordsAlias>table_15</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="CODIGO_USUARIO" id="4A470CA9-82D0-7F31-2CB1-9E09602667AE">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-12 00:20:12 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="63306FDB-634E-6BB6-6F76-DC2A5EFC5F1B" referredColumn="2F0A8724-2513-E1D3-68AB-129938F5C078"/>
+</associations>
+</Column>
+<Column name="CODIGO_HABILIDAD" id="2B366AAE-442C-3E84-6453-DBAD41D6A567">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-12 00:20:18 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="76B5FBFA-F414-1A4C-9218-B87F6F0EF1EA" referredColumn="5ABF4B39-C808-9BC3-9281-9A7E61D81B13"/>
+</associations>
+</Column>
+<Column name="FECHA_HORA_REGISTRO" id="9F08A742-3474-5D88-0DD6-2C65CDB5E96E">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-12 00:19:56 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DESCRIPCION" id="0D6E69AE-E27E-F712-3A9E-FF25E0305EC9">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-12 00:19:56 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CANTIDAD_APROBACIONES" id="ABB69A3D-FAA9-9B63-BD7A-ECCEBEC521A9">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-12 00:21:49 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="8E6D9708-2247-4903-8B22-23E0AFEF2EDA" name="TBL_HABILIDADES_X_USUARIO_PK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-12 00:20:38 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4A470CA9-82D0-7F31-2CB1-9E09602667AE"/>
+<colUsage columnID="2B366AAE-442C-3E84-6453-DBAD41D6A567"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="6E9003AD-5F88-1D76-2A58-6644E081E99F" name="TBL_HABILIDADES_X_USUARIO_TBL_USUARIOS_FK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-12 00:20:12 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4A470CA9-82D0-7F31-2CB1-9E09602667AE"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="6B88332D-031E-D9F6-526B-1617EF8BECE2" name="TBL_HABILIDADES_X_USUARIO_TBL_HABILIDADES_FK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-12 00:20:18 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="2B366AAE-442C-3E84-6453-DBAD41D6A567"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

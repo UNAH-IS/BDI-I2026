@@ -1,0 +1,42 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="C0D7A7C2-C626-1C4B-E8EF-60843EA408D8" name="TBL_MODALIDAD_CERTIFICADO">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:42:32 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<ordsAlias>table_11</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="CODIGO_MODALIDAD" id="D79F2005-0098-F941-8F59-B129696D92EB">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:42:57 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="NOMBRE_MODALIDAD" id="F7580FA5-CB95-2B9C-89F9-BFC2560C56CB">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:42:57 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="0F24A03F-8FD3-C374-42C2-8125C8351C21" name="TBL_MODALIDAD_CERTIFICADO_PK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-11 00:42:57 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D79F2005-0098-F941-8F59-B129696D92EB"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

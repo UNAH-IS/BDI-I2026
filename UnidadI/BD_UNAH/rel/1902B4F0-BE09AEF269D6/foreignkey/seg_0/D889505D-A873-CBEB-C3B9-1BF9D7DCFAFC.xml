@@ -1,0 +1,16 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="D889505D-A873-CBEB-C3B9-1BF9D7DCFAFC" containerWithKeyObject="E7CC9476-C572-D34C-F181-BFB66282A050" localFKIndex="0F77937E-69E8-078D-8206-9BC03389910D" name="TBL_ASIGNATURAS_TBL_PRIORIDAD_FK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-10 00:39:54 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<referredTableLongName>TBL_PRIORIDAD</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>467BBBE5-920B-9502-E5E8-81F3FC4244EC</referredTableID>
+<keyObject>7F529AAF-8266-2B72-7FEB-21E8B03C7E40</keyObject>
+<referredKeyID>7F529AAF-8266-2B72-7FEB-21E8B03C7E40</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>CODIGO_PRIORIDAD</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

@@ -1,0 +1,16 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="71E9F35B-E8F2-E386-52F5-4370A6A25CF0" containerWithKeyObject="98FA5F32-9C8F-727C-8905-C7CD9C8EA48D" localFKIndex="EDD68273-88A8-8365-EEFF-0580AA50C978" name="TBL_CARRERAS_X_ALUMNO_TBL_CARRERAS_FK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-03 00:18:38 UTC</createdTime>
+<ownerDesignName>BD_UNAH</ownerDesignName>
+<referredTableLongName>TBL_CARRERAS</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>502B3A9B-E22D-7A87-56A7-19E37592C745</referredTableID>
+<keyObject>F2D02096-81EA-86C4-687F-55F08D582F55</keyObject>
+<referredKeyID>F2D02096-81EA-86C4-687F-55F08D582F55</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>CODIGO_CARRERA</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

@@ -1,0 +1,16 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="F749C970-C40B-D081-9CD8-70826BF6771C" containerWithKeyObject="A2182BCD-7985-128E-DA8A-C2DAE280C04C" localFKIndex="DA777CE3-668F-3BC9-131D-9E28FD8CDCE3" name="TBL_OFERTAS_X_HABILIDADES_TBL_HABILIDADES_FK">
+<createdBy>erick</createdBy>
+<createdTime>2026-02-12 00:39:29 UTC</createdTime>
+<ownerDesignName>BD_Linkedin</ownerDesignName>
+<referredTableLongName>TBL_HABILIDADES</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>F76C8CF9-5474-D40C-AEC5-4969ABF57559</referredTableID>
+<keyObject>681AC1C8-8289-598A-6F1A-428AE79C4D38</keyObject>
+<referredKeyID>681AC1C8-8289-598A-6F1A-428AE79C4D38</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>CODIGO_HABILIDAD</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>
